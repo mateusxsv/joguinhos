@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Jogos Web - Mateus</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <h1>🎮 Jogos Web - Mateus</h1>
+        <nav>
+            <button id="btn-snake">Jogo da Cobrinha</button>
+            <button id="btn-connect">Connect 4</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- SNAKE -->
+        <section id="jogo-snake" class="jogo oculto">
+            <h2>🐍 Jogo da Cobrinha</h2>
+            <div class="info">
+                <span>Pontuação: <span id="snake-score">0</span></span>
+                <button id="snake-restart">Reiniciar</button>
+            </div>
+            <canvas id="snake-canvas" width="400" height="400"></canvas>
+            <p class="hint">Use as setas do teclado para controlar a cobra.</p>
+        </section>
+
+        <!-- CONNECT 4 -->
+        <section id="jogo-connect" class="jogo oculto">
+            <h2>🔴🟡 Connect 4</h2>
+            <div class="info">
+                <span id="connect-turn">Vez: Jogador 1 (🔴)</span>
+                <button id="connect-reset">Reiniciar</button>
+            </div>
+            <div id="connect-board" class="connect-board" aria-label="Tabuleiro Connect 4"></div>
+            <p id="connect-msg" class="hint"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Feito por Mateus 💻</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
